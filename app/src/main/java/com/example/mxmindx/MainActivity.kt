@@ -1,0 +1,1 @@
+// Moved to com.example.mindxsupport.activities.MainActivity.kt

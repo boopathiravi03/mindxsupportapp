@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MindX Support</string>
+    <string name="title_login">MindX Support</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="app_logo_desc">App Logo</string>
+
+    <string name="nav_chats">Chats</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_analytics">Analytics</string>
+</resources>
